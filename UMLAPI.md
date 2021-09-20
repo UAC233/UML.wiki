@@ -32,3 +32,13 @@ API网址：https://uac233.github.io/UML/umlapi/get/content/changelogs.txt
         }
 
 ```
+目前，这只是一个方法。我们需要调用他。
+```csharp
+    public partial class ChangeLogs : System.Windows.Controls.Page
+    {
+        public ChangeLogs()
+        {
+            InitializeComponent();
+            GetChangeLogs();
+        }
+```
