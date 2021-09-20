@@ -7,8 +7,7 @@ API网址：https://uac233.github.io/UML/umlapi/get/content/changelogs.txt
 然后把刚刚创建的Textbox取名一下。
 接着创建一个方法名GetChangeLogs()（取名随意）
 如果Textbox的名字是tb
-`
-private async void GetChangeLogs()
+`private async void GetChangeLogs()
         {
             await Task.Run(async () =>
             {
