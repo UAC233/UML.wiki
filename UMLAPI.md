@@ -3,11 +3,7 @@
 API网址：https://uac233.github.io/UML/umlapi/get/content/changelogs.txt
 
 #### 获取日志的方法 - C# WPF
-首先创建一个Textbox（可以储存String数据格式的控件都可以）
-然后把刚刚创建的Textbox取名一下。
-接着创建一个方法名GetChangeLogs()（取名随意）
-如果Textbox的名字是tb
-
+* 需要创建textblock并且改名，下面的代码块的textblock的名字为"tb"。
 ```csharp
 
         private async void GetChangeLogs()
